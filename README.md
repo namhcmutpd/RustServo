@@ -1,6 +1,7 @@
 # Servo Test Rust
 
-**Tác giả:** Trương Hoàng Nam  
+**Thực hiện:** Trương Hoàng Nam  
+**Mentor:** Anh Lê Ngọc Thạch
 **Mô tả:** Dự án này chứa các bài kiểm tra (test) cơ bản dùng ngôn ngữ Rust (Embedded Rust) để điều khiển động cơ Servo thông qua vi điều khiển Arduino. 
 
 Thay vì sử dụng ngôn ngữ C++ với thư viện `Servo.h` truyền thống trên Arduino IDE, dự án này áp dụng ngôn ngữ Rust cùng với thư viện phần cứng `arduino-hal`. Các chương trình này cho phép vi điều khiển Arduino sinh ra xung PWM (Pulse Width Modulation) trên các chân để trực tiếp điều khiển vị trí của Servo.
